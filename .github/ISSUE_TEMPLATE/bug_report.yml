@@ -1,0 +1,41 @@
+name: Bug report
+description: Something broke or behaved incorrectly
+title: "[bug] "
+labels: ["bug", "needs-triage", "from-game"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Include steps if you can — version/OS are often attached automatically from the game.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Expected vs actual behavior
+      placeholder: I expected X, but Y happened…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      placeholder: e.g. 0.1.0
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows / macOS / Linux
+    validations:
+      required: false

@@ -1,0 +1,41 @@
+name: Crash / performance
+description: Crash, freeze, or severe performance problem
+title: "[crash] "
+labels: ["crash", "bug", "needs-triage", "from-game"]
+body:
+  - type: markdown
+    attributes:
+      value: For freezes, hangs, hard crashes, or unplayable frame rates.
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What you saw
+      description: Crash to desktop, freeze, stutter, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When it happens
+      placeholder: Stage, menu, after death, on load…
+    validations:
+      required: false
+  - type: textarea
+    id: repro
+    attributes:
+      label: Repro steps (if known)
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+    validations:
+      required: false
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware notes (optional)
+      placeholder: GPU / RAM if relevant
+    validations:
+      required: false

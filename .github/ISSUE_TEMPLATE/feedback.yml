@@ -1,0 +1,33 @@
+name: Feedback / suggestion
+description: Idea, balance note, or general feedback
+title: "[feedback] "
+labels: ["feedback", "needs-triage", "from-game"]
+body:
+  - type: markdown
+    attributes:
+      value: Share an idea or balance note. Context from the game is helpful but optional.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your feedback
+      placeholder: What would make the game better?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area (optional)
+      options:
+        - Gameplay
+        - Balance
+        - UI / UX
+        - Audio / visuals
+        - Other
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+    validations:
+      required: false
